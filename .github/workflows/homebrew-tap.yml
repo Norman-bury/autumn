@@ -6,8 +6,11 @@ on:
       version:
         description: Autumn CLI version without the leading v (leave empty to use latest PyPI release)
         required: false
-  schedule:
-    - cron: '17 5 * * *'
+  # Daily schedule disabled because HOMEBREW_TAP_DEPLOY_KEY is not configured
+  # and Norman-bury/homebrew-tap / PyPI autumn-cli do not exist yet.
+  # Re-enable after publishing autumn-cli and adding HOMEBREW_TAP_DEPLOY_KEY.
+  # schedule:
+  #   - cron: '17 5 * * *'
 
 run-name: >-
   Homebrew Tap Sync ${{ inputs.version || 'latest' }}
